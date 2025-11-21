@@ -1,4 +1,8 @@
 ## Hi there 👋
+- 🔭 I’m currently working on WZUT
+- 🌱 I’m currently learning ...
+- 📫 How to reach me: donuqh83@gmail.com
+
 
 <!--
 **Klrta/Klrta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
